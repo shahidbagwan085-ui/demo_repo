@@ -31,6 +31,7 @@ DKTE offers a wide range of undergraduate, postgraduate, and doctoral programs a
 
 ---
 
+
 ## 🌟 Key Highlights
 - NAAC Accredited with ‘A+’ Grade.  
 - NBA Accredited programs.  
