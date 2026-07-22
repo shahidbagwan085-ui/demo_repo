@@ -21,6 +21,7 @@ D.K.T.E. Society's Textile & Engineering Institute, Ichalkaranji (Maharashtra, I
 
 ---
 
+
 ## 🏫 Academic Programs
 DKTE offers a wide range of undergraduate, postgraduate, and doctoral programs across disciplines:
 
