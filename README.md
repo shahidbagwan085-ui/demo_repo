@@ -7,6 +7,7 @@ This README provides an overview of the institute, its vision, academic programs
 
 ---
 
+
 ## 📘 About DKTE
 D.K.T.E. Society's Textile & Engineering Institute, Ichalkaranji (Maharashtra, India), is one of the premier institutes in engineering and textile education. Established with the mission to provide quality technical education, DKTE has consistently ranked among the top institutes in India.
 
